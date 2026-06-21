@@ -5,7 +5,7 @@ A ferramenta permite gerar senhas baseadas em 9 grupos distintos de caracteres, 
 
 # Author(s)
 
-Júlia de Medeiros Borba - borba.julia06@gmail.com
+Júlia de Medeiros Borba - borba.julia06@gmail.com  
 Luiz Renan da Silva Pontes - luizrenanpontes@gmail.com
 
 # Problems found or limitations
@@ -16,7 +16,7 @@ Não foram encontrados bugs impeditivos ou falhas de segmentação durante os te
 
 ## Limitações
 
-- A lógica que fizemos para ler as opções do terminal (com vários `if/else` e arrays de tamanho fixo) foi feita sob medida para os 9 grupos do projeto. Funciona perfeitamente agora, mas se no futuro quiséssemos adicionar 50 grupos novos, teríamos que reescrever essa parte para algo mais dinâmico.
+A lógica que fizemos para ler as opções do terminal (com vários `if/else` e arrays de tamanho fixo) foi feita sob medida para os 9 grupos do projeto. Funciona perfeitamente agora, mas se no futuro quiséssemos adicionar 50 grupos novos, teríamos que reescrever essa parte para algo mais dinâmico.
 
 # Grading
 
@@ -34,8 +34,9 @@ Preencha os itens que você implementou, indicando qual a nota esperada para cad
 
 # Compiling and Running
 
-O projeto utiliza CMake para compilação.
+O projeto utiliza CMake para compilação.  
 Certifique-se de estar na raiz do repositório e execute:
+
 ```
 # 1. Gera os arquivos de build em uma pasta separada
 cmake -S . -B build
@@ -43,9 +44,11 @@ cmake -S . -B build
 # 2. Gerencia a compilação do código-fonte
 cmake --build build
 ```
+
 Após a compilação, o executável estará disponível no diretório `build`.
 
 Exemplos de execuções:
+
 ```
 ./build/passgen --len 20 -ludopqsm --math --braces
 ./build/passgen --len 2 -a -f
